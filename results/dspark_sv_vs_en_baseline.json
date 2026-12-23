@@ -1,0 +1,32 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "hardware": "8x NVIDIA H200 SXM (TP=8)",
+  "speculative_config": {
+    "method": "dspark",
+    "num_speculative_tokens": 3
+  },
+  "sv": {
+    "lang": "sv",
+    "n_prompts": 8,
+    "completion_tokens": 2048,
+    "elapsed_s": 6.09,
+    "tok_per_s": 336.1,
+    "drafted": 2889,
+    "accepted": 1081,
+    "draft_steps": 963,
+    "acceptance_rate": 0.3742,
+    "mean_accepted_per_step": 1.123
+  },
+  "en": {
+    "lang": "en",
+    "n_prompts": 8,
+    "completion_tokens": 2048,
+    "elapsed_s": 5.97,
+    "tok_per_s": 343.0,
+    "drafted": 2823,
+    "accepted": 1113,
+    "draft_steps": 941,
+    "acceptance_rate": 0.3943,
+    "mean_accepted_per_step": 1.183
+  }
+}
